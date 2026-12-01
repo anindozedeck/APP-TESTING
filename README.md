@@ -4,6 +4,10 @@
 
 ReplyWell is an AI-assisted customer reply draft tool for small businesses in Nairobi, Kenya. Staff paste a customer complaint, generate a calm and professional reply, review it, personalize it, and copy it for use in their support channel.
 
+I help small Nairobi businesses draft calm, professional customer replies quickly using Python, Flask, and Anthropic AI.
+
+My ideal client is a small shop, courier, Airbnb host, restaurant, or other customer-facing business in Nairobi that receives regular complaints through WhatsApp, email, or social media but has no dedicated support team. They need a simple, affordable way to give every customer a thoughtful, consistent, and human-reviewed response without slowing down daily operations.
+
 The app sends complaint text to Anthropic for drafting. Do not enter payment details, passwords, or other sensitive customer information.
 
 ## Project package
