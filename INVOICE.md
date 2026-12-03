@@ -38,6 +38,24 @@
 | Tax/VAT | KES 0 |
 | **Total due** | **KES 25,000** |
 
+## Service pricing guide
+
+Packages for new projects; final scope may affect pricing. Third-party API usage is billed separately. The invoice above reflects the separately agreed project price.
+
+| Main service | Basic | Standard — Most popular | Premium |
+|---|---|---|---|
+| **1. AI Customer Reply Assistant** | KES 10,000 | **KES 18,000** | KES 28,000 |
+| **2. Custom Web Application** | KES 10,000 | **KES 18,000** | KES 28,000 |
+| **3. AI/API Integration** | KES 10,000 | **KES 18,000** | KES 28,000 |
+
+### What each tier includes
+
+| Tier | Package |
+|---|---|
+| **Basic — KES 10,000** | Core script. Code and README provided; no support. You handle fixes if it breaks. |
+| **Standard — KES 18,000** | Build and setup, 30 days of support, one revision, and WhatsApp access for questions. |
+| **Premium — KES 28,000** | Build and setup, 90 days of support, three revisions, and a monthly check-in call. |
+
 ## Payment details
 
 [Bank payment details]
